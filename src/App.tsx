@@ -198,7 +198,7 @@ export default function App() {
             <canvas
               ref={canvasRef}
               className="block touch-none"
-              aria-label="Ondagami Spielfeld"
+              aria-label="ONDA Spielfeld"
             />
           </div>
         </div>

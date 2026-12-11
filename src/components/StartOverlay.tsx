@@ -35,7 +35,7 @@ export function StartOverlay({
         background:
           'radial-gradient(circle at 50% 45%, rgba(0, 0, 0, 0.06) 0%, rgba(0, 0, 0, 0.34) 100%)',
       }}
-      aria-label="Ondagami starten"
+      aria-label="ONDA starten"
     >
       {/* Top bar with discreet settings icon */}
       <div className="w-full flex items-center justify-end">
@@ -70,7 +70,7 @@ export function StartOverlay({
             textShadow: '0 2px 24px rgba(0, 0, 0, 0.32)',
           }}
         >
-          ONDAGAMI
+          ONDA
         </h1>
         <p
           className="mt-3.5 text-[13px] tracking-[0.22em] pl-[0.22em] font-normal"
